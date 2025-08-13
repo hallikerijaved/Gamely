@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Gamely</title>
+    
+    <!-- 🔗 Styles & Frameworks -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+
+    <!-- 🎮 Navigation -->
+    <header class="header">
+        <h1 class="logo"><a href="index.html" class="neon-text">GAMELY</a></h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html"><i data-lucide="home"></i> Home</a></li>
+                <li><a href="about.html"><i data-lucide="info"></i> About</a></li>
+                <li class="nav-jeux"><a href="jeux.html"><i data-lucide="gamepad-2"></i> Games</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i data-lucide="menu"></i>
+        </div>
+    </header> 
+    <div class="container">
+        <main class="content">
+            <!-- 🎮 Main Section -->
+            <section class="hero2" data-aos="fade-up">
+                <a href="index.html"><img src="images/gamely.png" alt="Gamely Logo" class="hero-logo2" data-aos="fade-up"></a>
+                <h1 class="hero-title2">
+                    <a href="#explanation-carousel" style="color: inherit; text-decoration: none;">
+                        About Gamely
+                    </a>  
+                </h1>
+                <p class="about-text">
+                    <strong>Gamely</strong> – A <span class="neon-textC">showcase of games</span> that are varied, optimized, adapted, and improved. 
+                <br>I’m not the creator, but I worked on their compatibility, design 
+                <br>and bug fixing for a better experience 🚀
+                </p>
+            </section>
+    </div>
+    <!-- 🎠 Presentation Carousel -->
+    <div id="explanation-carousel" class="swiper-container presentation-carousel" data-aos="fade-up">
+        <div class="swiper-wrapper">     
+            <!-- 📌 Slide 1: Game Information -->
+            <div class="swiper-slide table-container">
+                <h2>📊 Game Information</h2>
+                <table class="game-table">
+                    <thead>
+                        <tr>
+                            <th>🎮 Game</th>
+                            <th>📝 Description</th>
+                            <th>📌 Category</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Legilimens</td>
+                            <td>A game that reads your mind and blows your brain!</td>
+                            <td>Mindblowing</td>
+                        </tr>
+                        <tr>
+                            <td>Memory Cards</td>
+                            <td>A memory game where you have to match pairs.</td>
+                            <td>Puzzle</td>
+                        </tr>
+                        <tr>
+                            <td>LabyQuest</td>
+                            <td>Explore and solve randomly generated mazes.</td>
+                            <td>Adventure</td>
+                        </tr>
+                        <tr>
+                            <td>AI Chess</td>
+                            <td>Play chess against an artificial intelligence.</td>
+                            <td>Strategy</td>
+                        </tr>
+                        <tr>
+                            <td>Pacman</td>
+                            <td>Avoid ghosts and eat all the pac-dots.</td>
+                            <td>Arcade</td>
+                        </tr>
+                        <tr>
+                            <td>SpeedyVerse</td>
+                            <td>3D racing with obstacles to avoid.</td>
+                            <td>Action</td>
+                        </tr>
+                        <tr>
+                            <td>Quizely</td>
+                            <td>Test your knowledge with varied questions about Gamely!</td>
+                            <td>Quiz</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>     
+    
+            <!-- 📌 Slide 2: Favorite Games Ranking -->
+            <div class="swiper-slide">
+                <div class="table-container">
+                <h2>🎖️ Favorite Games Ranking</h2>
+                <ol>
+                    <li>1️⃣ <strong>Legilimens</strong> – A game that twists your brain!</li>
+                    <li>2️⃣ <strong>Pacman</strong> – Guaranteed nostalgia and fun!</li>
+                    <li>3️⃣ <strong>SpeedyVerse</strong> – A high-speed race.</li>
+                    <li>4️⃣ <strong>Memory Cards</strong> – Exercise your memory!</li>
+                    <li>5️⃣ <strong>AI Chess</strong> – Intellectual challenge against AI.</li>
+                    <li>6️⃣ <strong>LabyQuest</strong> – Escape and adventure.</li>
+                    <li>7️⃣ <strong>Quizely</strong> – Test your knowledge about Gamely!</li>
+                </ol>
+                </div> 
+            </div>
+            
+            <!-- 📌 Slide 3: How Gamely Works -->
+            <div class="swiper-slide">
+                <div class="table-container">
+                <h2>🔄 How Does Gamely Work?</h2>
+                <ol>
+                    <li>1️⃣ Explore the game gallery</li>
+                    <li>2️⃣ Click on a game to open its dedicated window</li>
+                    <li>3️⃣ Play instantly without downloading</li>
+                    <li>4️⃣ Compare your scores and share with friends</li>
+                </ol>
+                </div>
+            </div>  
+
+            <!-- 📌 Slide 5: Documentation Resources Used -->
+            <div class="swiper-slide">
+                <div class="table-container">
+                    <h2>📚 Documentation Resources Used</h2>
+                    <ol>
+                        <li>1️⃣ <strong><a href="https://developer.mozilla.org/">MDN Web Docs</a></strong> – Documentation</li>
+                        <li>2️⃣ <strong><a href="https://stackoverflow.com/">Stack Overflow</a></strong> – Forum</li>
+                        <li>3️⃣ <strong><a href="https://css-tricks.com/">CSS-Tricks</a></strong> – Blog</li>
+                        <li>5️⃣ <strong><a href="https://caniuse.com/">Can I use</a></strong> – Compatibility tool</li>
+                        <li>6️⃣ <strong><a href="https://dribbble.com/">Dribbble</a></strong> – Creative platform</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- 📌 Slide 4: Technologies Used -->
+            <div class="swiper-slide">
+                <div class="table-container">
+                <h2>🚀 Technologies Used</h2>
+                <ul>
+                    <li>🎨 <a href="https://tailwindcss.com/" target="_blank">TailwindCSS</a> – Rapid design</li>
+                    <li>🎡 <a href="https://swiperjs.com/" target="_blank">Swiper.js</a> – Interactive carousel</li>
+                    <li>🔥 <a href="https://aos.js.org/" target="_blank">AOS.js</a> – Scroll animations</li>
+                    <li>🌀 <a href="https://greensock.com/gsap/" target="_blank">GSAP</a> – Smooth animations</li>
+                    <li>📢 <a href="https://sweetalert2.github.io/" target="_blank">SweetAlert2</a> – Alert windows</li>
+                    <li>🎭 <a href="https://lucide.dev/" target="_blank">Lucide Icons</a> – Stylish icons</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    
+        <!-- Pagination & Navigation buttons -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+    
+<!-- 🌍 Footer with sources and credits -->
+    <footer class="footer" data-aos="fade-up">
+        <p>📚 Sources & Documentation:</p>
+        <ul>
+            <li><a href="https://stackoverflow.com/" target="_blank">Stackoverflow</a></li>
+            <li><a href="https://swiperjs.com/" target="_blank">Swiper.js</a></li>
+            <li><a href="https://developer.mozilla.org/en/" target="_blank">MDN</a></li>
+            <li><a href="https://lucide.dev/" target="_blank">LucideIcon</a></li>
+        </ul>
+        <p>🛠️ Developed by <a href="#" target="_blank" class="neon-underline">Javed Hallikeri</a></p>
+
+        <!-- 🔗 GitHub Button -->
+        <div class="github-btn">
+            <a href="#" target="_blank">
+                <img src="images/github.svg" alt="GitHub" class="github-icon"> View on GitHub
+            </a>
+        </div>
+    </footer>
+
+    
+        <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+        <script src="js/script.js"></script>
+        <script>
+            AOS.init();
+        
+            var swiper = new Swiper(".presentation-carousel", {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                effect: "slide",
+                speed: 600,
+            });
+        
+            function toggleMenu() {
+                const navLinks = document.querySelector(".nav-links");
+                navLinks.classList.toggle("active");
+            }
+        </script>    
+</body>
+</html>

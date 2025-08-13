@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="cr1efGqsh8oMB8NHNK5yK_s4SB894zmmZJw9HRhCme0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legilimens</title>
+    <meta name="description" content='A simple but amazing 21 cards magic trick!'>
+    <meta property="og:url" content="https://praashoo7.github.io/21-Cards-Trick/"/>
+    <meta property="og:title" content="21 Cards Trick" />
+    <meta property="og:image" content="https://praashoo7.github.io/21-Cards-Trick/imgs/ReadMe-Images/OGImg.png"/>
+    <meta property="og:description" content='Legilimens!'/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:image:alt" content="21-Cards-Trick Banner">
+    <meta name="twitter:url" content="https://praashoo7.github.io/21-Cards-Trick/"/>
+    <meta name="twitter:title" content="21-Cards-Trick"/>
+    <meta name="twitter:description" content='Legilimens!'/>
+    <meta name="twitter:image" content="https://praashoo7.github.io/21-Cards-Trick/imgs/ReadMe-Images/OGImg.png"/>
+    <meta name="description" content='Legilimens!'/>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="icons/mainIcon.ico?v=1">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L4THQ7KT4C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L4THQ7KT4C');
+</script>
+
+<body>
+
+    <audio id="firstAudio" src="sounds/Big.mp3" preload="auto"></audio>
+    <audio id="middleAudio" src="sounds/MIX.mp3"></audio>
+    <audio id="lastAudio" src="sounds/LAST.mp3" preload="auto"></audio>
+
+    <div class="bgImg" id="bgImg"></div>
+
+    <div class="buttonSet">
+        <button class="help" id="help" onclick="openHelp()">
+            <!-- SVG Help Icon -->
+        </button>
+        <div class="wantHelp">Help?</div>
+    </div>
+
+    <div class="overlay" id="infoMain">
+        <div class="info">
+            <h1>How to Start?</h1>
+            <div class="divider"></div>
+            <span>
+                <li>On the first page, choose one of the cards and keep it in mind. Once you have made your choice, click the "Guess My Card" button!</li>
+                <li>On the next page, you will be asked "3" times to select the column in which your card is located!</li>
+                <li>After the third selection, the card you had in mind will be revealed!</li>
+            </span>
+            <button onclick="closeHelp()" class="close" id="close">Close</button>
+        </div>
+    </div>
+
+    <h1 class="mainH" id="mainH" onclick="window.location.reload()">21 Cards -<span> Legilimens</span></h1>
+
+    <div class="main" id="main">
+        <div class="allCards" id="allCards">
+            <div class="mainPile" id="mainPile">
+                <div class="front"></div>
+            </div>
+            <div class="cards" id="cards"></div>
+            <button class="start" id="start" onclick="start()">
+                Guess My Card
+            </button>
+        </div>
+
+        <div class="game" id="game">
+            <div class="mainPile" id="mainPile">
+                <div class="front"></div>
+            </div>
+            <div class="blocks">
+                <div class="firstBlock" id="firstBlock">First</div>
+                <div class="secondBlock" id="secondBlock">Second</div>
+                <div class="thirdBlock" id="thirdBlock">Third</div>
+            </div>
+            <div class="radioButtons" id="radioButtons">
+                <label>
+                    First
+                    <input type="radio" id="col1" class="col" name="colSelect">
+                    <span class="slider"></span>
+                </label>
+                <label>
+                    Second
+                    <input type="radio" id="col2" class="col" name="colSelect">
+                    <span class="slider"></span>
+                </label>
+                <label>
+                    Third
+                    <input type="radio" id="col3" class="col" name="colSelect">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <button class="submitSelection" id="submitSelection" onclick="submitSelection()">
+                Submit Selection
+            </button>
+        </div>
+
+        <div class="hypeUp" id="hypeUp">Your card is...</div>
+        <div class="answer" id="answer"></div>
+    
+    </div>
+    <div class="mainStepper"></div>
+
+    <label class="muteCheck" for="checkboxMute" id="muteCheck">
+        <input type="checkbox" id="checkboxMute">
+        <div class="line" id="line"></div>
+        <!-- Speaker SVG -->
+        <div class="soundTip">Sound</div>
+    </label>
+
+    <div class="small_device">
+        <div class="small_device_card">
+            <div class="small_device_text">
+                You know, if you try to place a real card on your screen right now, even that would be wider than what you have there!<br>Please switch to a larger device.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
+<script src="index.js"></script>
